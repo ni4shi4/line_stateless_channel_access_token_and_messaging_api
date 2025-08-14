@@ -1,0 +1,4 @@
+export LINE_CHANNEL_ID=
+export LINE_KID=
+export LINE_PRIVATE_JWK_PATH=
+export LINE_USER_ID=
